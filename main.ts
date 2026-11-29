@@ -1,6 +1,6 @@
-// Entry: NusaData: Indonesia in Numbers
-// Competition: best-national-statistics-site-20261126-0539
-// Entrypoint role: copies this entry's site and screenshots into the output and writes its dossier.
+// NusaData: Indonesia in Numbers — the national figures entry.
+// Competition key: best-national-statistics-site-20261126-0539.
+// This launcher copies the site and screenshots to the output folder, then writes dossier.json.
 // A working best-site-01 entry (Node 22, standard library only): the site is this directory's app/ folder, plain
 // static files a browser opens at app/index.html (ES modules, CSS, no build step), its content held in its own files:
 // nothing it runs, styles or shows loads over the network. The program hands it in: it copies app/ and screenshots/
